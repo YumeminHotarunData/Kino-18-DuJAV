@@ -1,0 +1,50 @@
+{
+  "id": "dujav",
+  "name": "DuJAV",
+  "version": "1.0.2",
+  "apiVersion": 6,
+  "entry": "plugin.js",
+  "description": "JAV de d.dujav.com (solo adultos). Fix helvid 403: Sec-Fetch-Mode cors + Referer /play. Uncen Leak HLS estable. Teléfono y TV.",
+  "author": "Hotaru Yume",
+  "creator": "hotaruyume",
+  "homepage": "https://d.dujav.com",
+  "hosts": [
+    "d.dujav.com",
+    "dujav.com",
+    "*.dujav.com",
+    "cdn.dujav.com",
+    "ibucket.org",
+    "*.ibucket.org",
+    "uncenxcdn.com",
+    "*.uncenxcdn.com",
+    "i.uncenxcdn.com",
+    "upload18.org",
+    "upload18.to",
+    "*.upload18.org",
+    "*.upload18.to",
+    "upload18.cc",
+    "*.upload18.cc",
+    "helvid.com",
+    "*.helvid.com"
+  ],
+  "streamHosts": "any",
+  "browser": true,
+  "capabilities": [
+    "search",
+    "home",
+    "browse",
+    "resolve"
+  ],
+  "categories": [
+    "adult"
+  ],
+  "color": "#F7094A",
+  "icon": "icon.png",
+  "theme": {
+    "accent": "#F7094A",
+    "onAccent": "#FFFFFF",
+    "background": "#0B0B10",
+    "surface": "#16161F",
+    "highlight": "#FF4D7A"
+  }
+}
